@@ -1,0 +1,33 @@
+{
+    "gpt_groundedness": {
+        "pass_count": 50,
+        "pass_rate": 1.0,
+        "mean_rating": 5.0
+    },
+    "gpt_relevance": {
+        "pass_count": 49,
+        "pass_rate": 0.98,
+        "mean_rating": 4.28
+    },
+    "answer_length": {
+        "mean": 1491.68,
+        "max": 3358,
+        "min": 240
+    },
+    "latency": {
+        "mean": 4.64,
+        "max": 10.270571,
+        "min": 1.677485
+    },
+    "citations_matched": {
+        "total": 36,
+        "rate": 0.73
+    },
+    "any_citation": {
+        "total": 46,
+        "rate": 0.92
+    },
+    "num_questions": {
+        "total": 50
+    }
+}
